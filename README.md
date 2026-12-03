@@ -1,5 +1,7 @@
 # ⚠️ Risk Register
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 **A template for capturing the outcomes of threat modeling workshops**, and for
 tracking security and privacy risks over time via version control.
 
