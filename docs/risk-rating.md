@@ -1,15 +1,12 @@
 # Risk rating
 
-After identifying a threat, rate it by its **likelihood** of occurrence and the
-**impact** of a successful attack. Combining the two gives an overall
-**severity**, which is what orders the register and decides what gets attention
-first.
+Rate each threat by its **likelihood** and the **impact** if it occurs.
+Combine the ratings to determine **severity**, which sets the order of
+risks in the [register](../risks/REGISTER.md).
 
-You may design your own scoring scheme. The important thing is to apply it
-_consistently_ – the goal is to rank risks against each other, not to achieve
-false precision on any one. The scheme below is a common default, aligned with
-[TS-54](https://kieranpotts.com/standards/054) and the
-register's fields.
+Use the same scale and time horizon across assessments so readers can
+compare risks. The scales below follow the register's fields and
+[TS-54](https://kieranpotts.com/standards/054).
 
 ## Likelihood (probability)
 
@@ -38,9 +35,12 @@ operational dimensions?
 
 ## Severity
 
-Combine likelihood and impact into a single severity. A simple matrix works
-well: the higher of the two axes tends to dominate, and a high–high combination
-is always Critical.
+Use the same scoring rules for every assessment. Document how each
+combination of likelihood and impact maps to a severity. For example,
+the [payment flow workshop](../risks/2026-06-15-acme-payment-flow/)
+rated a likely threat with critical impact as high severity.
+
+Use the following table to interpret the resulting severity.
 
 | Severity | Interpretation |
 | -------- | -------------- |
@@ -55,8 +55,7 @@ report's threat assessment table and – for risks worth tracking – the
 
 ## Residual risk
 
-After a mitigation is applied, re-rate the risk to get its **residual risk** –
-what remains despite the countermeasures. A mitigation rarely reduces a risk to
-zero. The residual risk is what you are actually choosing to live with, so it,
-too, belongs in the register and should be reviewed on the same cadence as the
-risk itself.
+Reassess the risk after the mitigation takes effect. Record the severity
+that remains and the review date in the register. If you estimate the
+effect of a planned mitigation, label the estimate as projected. Keep the
+current rating until you can verify the change.

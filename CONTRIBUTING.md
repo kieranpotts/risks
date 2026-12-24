@@ -2,22 +2,17 @@
 
 <!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
 
-These contributing guidelines provide step-by-step instructions for running a
-threat modeling workshop, landing its report, and keeping the risk register
-current.
-
-The focus here is on the mechanics and guardrails of the process. See the
-[documentation](./docs/) for more general guidance on threat modeling and
-risk rating.
+Use this guide to run a threat modeling workshop, submit the report, and
+keep the risk register current. See the [workshop guide](./docs/) for help
+identifying threats and rating risks.
 
 See also [TS-54](https://kieranpotts.com/standards/054)
 for the technical standard that underpins this process.
 
-****
-The capitalized words REQUIRED, MUST, MUST NOT, RECOMMENDED, SHOULD,
-SHOULD NOT, OPTIONAL, and MAY herein are to be interpreted as described
-in [IETF RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
-****
+> [!IMPORTANT]
+> The terms REQUIRED, MUST, MUST NOT, RECOMMENDED, SHOULD, SHOULD NOT,
+> OPTIONAL, and MAY have the meanings defined in
+> [IETF RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 
 ## Workflow
 
@@ -25,45 +20,41 @@ in [IETF RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 > [Agent skills](./.agents/skills/) are available to help automate some steps in
 > this workflow.
 
-1.  Scope the workshop. Decide what is being threat modeled – which systems,
-    subsystems, services, or data flows are in-scope. Decide which threat
-    modeling frameworks apply. Choose STRIDE as a minimum, extend with LINDDUN
-    for privacy-sensitive systems, and consider adding OWASP categories and
-    top-10 lists, etc.
+### Report a workshop
 
-2.  Gather the inputs the workflow needs: architecture diagrams, data-flow
-    diagrams, the previous workshop report (if updating), and the deployment
-    topology.
+1.  Choose the systems, services, and data flows to assess. Use STRIDE at
+    a minimum. Add LINDDUN for privacy and consider relevant OWASP lists.
 
-3.  Hold a threat modeling workshop to review the current risks in the target
-    system or subsystem.
+2.  Gather architecture, data flow, and deployment diagrams and any previous
+    workshop report.
 
-4.  Write up the findings from the workshop. Branch off `latest/main` using the
-    convention `report/<slug>`, where `<slug>` is a short, hyphen-delimited
-    description of the workshop's scope, eg. `report/payment-flow`. Write up the
-    report based on the [template](./risks/TEMPLATE.md). Save the report at
-    `risks/YYYY-MM-DD-<slug>/README.md`, with the header metadata filled in.
-    Prepend a row to the [workshop index](./risks/INDEX.md).
+3.  Hold the workshop and [rate the threats](./docs/risk-rating.md).
 
-5.  Update the [risk register](./risks/REGISTER.md). Promote each threat worth
-    tracking into a new row of the register, with a fresh reference number.
+4.  Branch from `latest/main` as `latest/report/<slug>`, for example
+    `latest/report/payment-flow`. Copy the [template](./risks/TEMPLATE.md)
+    to `risks/YYYY-MM-DD-<slug>/README.md` using the workshop date.
+    Complete the report and add a row to the top of the
+    [workshop index](./risks/INDEX.md).
+
+5.  Update the [register](./risks/REGISTER.md). Give each new risk a
+    unique reference. Update existing risks in place.
 
 6.  Commit your changes with the message `create: <description>`, where
-    `<description>` is a short prose title, written full lowercase, eg.
+    `<description>` is a short prose title, written in lowercase, eg.
     `create: payment flow threat model`. Open a pull request as a draft, with
     the same title as the commit message.
 
-7.  When the report is ready for review, transition the pull request out of
-    its draft state. Gather feedback via normal pull request comments.
+7.  Add the pull request number to the report's `PR` field. Commit and
+    push that update separately. Mark the pull request ready for review
+    and address feedback in the comments.
 
 8.  Once review is settled, squash-merge the pull request, using the PR title as
-    the merge-commit message. Delete the `report/*` branch.
+    the merge-commit message. Delete the `latest/report/*` branch.
 
-Between workshops, keep the risk register up-to-date, for example to reflect
-newly-implemented mitigation strategies.
+### Update the register between workshops
 
-1.  Branch off `latest/main` using the convention `register/<slug>`, eg.
-    `register/mfa-rollout` or `register/q3-review`.
+1.  Branch off `latest/main` using the convention `latest/register/<slug>`, eg.
+    `latest/register/mfa-rollout` or `latest/register/q3-review`.
 
 2.  Update the affected rows of the [risk register](./risks/REGISTER.md) in
     place – mitigation status, severity, residual risk, and the review date.
@@ -93,10 +84,9 @@ newly-implemented mitigation strategies.
 - Workshop reports MUST be treated as immutable once merged. To reassess the
   system, hold a new session – a merged report MUST NOT be edited.
 
-- This repository is discovery and record-keeping only. It MUST NOT change any
-  code, and threat identification MUST NOT include actively exploiting the
-  system. Mitigation _work_ is tracked in the relevant code repository's own
-  issue tracker; the register links out to it.
+- Participants MUST NOT change code or actively exploit the system during
+  the assessment. Track mitigation work in the relevant code repository
+  and link to the issue from the register.
 
 - The GitHub issue tracker MUST be used only for maintenance work on this
   repository itself.
@@ -105,27 +95,21 @@ newly-implemented mitigation strategies.
 
 ### Pre-commit hooks
 
-It is RECOMMENDED to install the [pre-commit](https://pre-commit.com) framework
-to enable local validation hooks before committing. You need only to run the
-following command once to install pre-commit system-wide:
+The [pre-commit](https://pre-commit.com) framework is RECOMMENDED for
+local validation. Install it once for your user account.
 
 ```bash
 pipx install pre-commit
 ```
 
-Then install the pre-commit hooks in every local repository where you want
-pre-commit checks to be run:
+Run the following command in each repository where you want to enable checks.
 
 ```bash
 pre-commit install
 ```
 
-This installs all hook types declared in `.pre-commit-config.yaml`
-(`pre-commit`, `commit-msg`).
-
-Edit `./.pre-commit-config.yaml` to configure the pre-commit validation checks
-you want for your project. See the [pre-commit](https://pre-commit.com) docs for
-details.
+This installs the `pre-commit` and `commit-msg` hooks. To change which checks
+run, edit [the pre-commit configuration](./.pre-commit-config.yaml).
 
 ## Contributor license agreement
 

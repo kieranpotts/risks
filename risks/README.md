@@ -5,8 +5,7 @@ workshops for [Project Name].
 
 The workshop reports capture the system context assessed, the threat modeling
 frameworks applied (eg. STRIDE), and the threats identified in the workshop.
-The findings from workshops feed the risk register, which tracks the status of
-current identified security and privacy risks.
+The register tracks how the team responds to each risk over time.
 
 ## Structure
 
@@ -22,25 +21,13 @@ risks/
 
 ## Workflow
 
-1.  Create a `latest/report/<slug>` branch.
-
-2.  Copy the [template](./TEMPLATE.md) to `YYYY-MM-DD-<slug>/README.md`,
-    where `YYYY-MM-DD` is the date of the threat modeling workshop, and `<slug>`
-    is a short hyphen-delimited description of the target software component,
-    subsystem, or service that is the subject of the risk assessment.
-
-3.  Open a draft PR.
-
-4.  Undertake the threat modeling workshop.
-
-5.  Write up the report. Add supporting artifacts to the
-    `YYYY-MM-DD-<slug>/` directory, referenced from the `README.md`.
-
-6.  Add the report to the index in the `INDEX.md` file.
-
-7.  Update the risk register (`REGISTER.md`) with details of new and changed
-    risks identified in the report.
-
-8.  Open the PR for comments.
-
-9.  Resolve comments and merge into `latest/main`.
+1. [Scope the workshop](../CONTRIBUTING.md#report-a-workshop) and gather
+   the diagrams and reports needed for the assessment.
+2. Copy the [report template](./TEMPLATE.md) to `YYYY-MM-DD-<slug>/README.md`
+   on a `latest/report/<slug>` branch. Use the workshop date and a short,
+   hyphenated description of the scope.
+3. Record the findings and link to supporting files in the same directory.
+4. Add the report to the [index](./INDEX.md) and update the
+   [register](./REGISTER.md) with new and reassessed risks.
+5. Submit the changes in a draft pull request. Mark it ready for review,
+   resolve comments, and squash-merge into `latest/main`.

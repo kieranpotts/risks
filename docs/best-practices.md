@@ -1,7 +1,7 @@
 # Best practices
 
 Practical guidance for running a good threat modeling session and keeping the
-register honest.
+register current.
 
 ## Model early, and iterate
 
@@ -20,7 +20,7 @@ champion facilitates; everyone else plays security analyst.
 
 ## Use more than one model
 
-Feed the session several representations of the system – infrastructure, data
+Review several representations of the system – infrastructure, data
 flows (at rest and in transit), services and components, component boundaries and
 interfaces, business logic, and external dependencies. Each model surfaces a
 different category of threat.
@@ -32,12 +32,12 @@ data (especially under GDPR or CCPA), and OWASP categories for web-facing
 systems. A consistent classification makes the register searchable and the
 coverage auditable. An unclassified threat is an unfinished one.
 
-## Rate consistently, not precisely
+## Apply the same rating scale throughout
 
 The point of a likelihood × impact rating is to _rank_ risks against each other,
 so the worst get attention first. Consistency across the register matters far
 more than the illusion of precision in any single score. Pick one scheme (see
-[risk-rating.md](./risk-rating.md)) and apply it the same way every time.
+[risk rating guide](./risk-rating.md)) and apply it the same way every time.
 
 ## "Accept the risk" is a valid outcome
 
@@ -53,7 +53,7 @@ scatter status across workshop reports – those are frozen. When a mitigation
 ships or a review happens, update the row in place with
 [`/update-register`](../.agents/skills/update-register/).
 
-## Don't overstate the posture
+## Verify mitigations before changing ratings
 
 Merge a register change that lowers a risk – "mitigated", residual risk down –
 only once the mitigation is genuinely in production. A register that claims

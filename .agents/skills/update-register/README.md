@@ -9,7 +9,7 @@ workshop report is drafted, reviewed, merged, and then frozen, while the
 register is living documentation whose rows are revised in place forever
 afterwards. A workshop seeds its register rows on the report's own branch; from
 the moment that report lands in `latest/main`, every further change to those
-rows goes through this skill instead, on a `register/<slug>` branch of its own.
+rows goes through this skill instead, on a `latest/register/<slug>` branch of its own.
 
 ## Interactivity
 

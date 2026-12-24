@@ -19,7 +19,7 @@ or run.
 - **`risks/`** — The risk register and workshop reports.
 
   - **`risks/REGISTER.md`** is the living register of tracked risks. It is the
-    single source-of-truth for where each identified risk stands right now.
+    single source of truth for where each identified risk stands right now.
 
   - **`risks/INDEX.md`** is the append-only catalog of every threat modeling
     workshop held.
@@ -42,11 +42,11 @@ There are no lifecycle states. The register is updated in place.
     (privacy), OWASP, etc. Gather architecture, data-flow, and deployment
     diagrams, and any previous report. Hold the workshop.
 
-2.  Branch off `latest/main` as `report/<slug>`. Write
+2.  Branch off `latest/main` as `latest/report/<slug>`. Write
     `risks/YYYY-MM-DD-<slug>/README.md` from the template, with its metadata
     header, and prepend a row to `risks/INDEX.md`.
 
-3.  Add each threat worth tracking to `risks/REGISTER.md` with a new reference.
+3.  Update `risks/REGISTER.md`. Assign new references only to new risks.
 
 4.  Commit as `create: <description>`, description all lowercase. Open a draft PR
     with the same title.
@@ -56,7 +56,7 @@ There are no lifecycle states. The register is updated in place.
 
 ### Register updates between workshops
 
-1.  Branch off `latest/main` as `register/<slug>`.
+1.  Branch off `latest/main` as `latest/register/<slug>`.
 
 2.  Update affected rows: mitigation status, severity, residual risk, review date.
 
@@ -98,7 +98,7 @@ Claude Code.
 ## References
 
 The following technical standards (TS) govern this project. Fetch and ingest
-the relevant standards as-and-when required for the task at hand.
+the relevant standards as needed for the task.
 
 - [**TS-54: Threat Modeling**](https://kieranpotts.com/standards/054/AGENTS.md)
 - [**TS-25: Technical Documentation**](https://kieranpotts.com/standards/025/AGENTS.md)

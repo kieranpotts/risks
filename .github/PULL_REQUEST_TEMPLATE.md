@@ -14,7 +14,7 @@ Use whichever section applies. Delete the other.
 
 ### A threat modeling workshop report
 
-On opening this PR (open it as a draft):
+#### Open a draft PR
 
 - [ ] The branch is named `latest/report/<slug>`.
 - [ ] The report is saved at `risks/YYYY-MM-DD-<slug>/README.md`, with the
@@ -27,23 +27,24 @@ On opening this PR (open it as a draft):
 - [ ] Every identified threat is classified using a named framework (STRIDE as
       a minimum) and rated by likelihood and impact, using a consistent
       scoring scheme.
-- [ ] Every threat worth tracking is promoted into a new row of
-      `risks/REGISTER.md`, with a fresh reference number.
+- [ ] Each tracked risk has one row in `risks/REGISTER.md`. Only new risks
+      receive new reference numbers.
 - [ ] No code was changed, and no threat was verified by actively exploiting
       the system. This repository is discovery and record-keeping only.
 
-Mark this PR ready for review when:
+#### Prepare for review
 
+- [ ] The report header includes the PR number.
 - [ ] No generic template text or unfilled placeholders remain.
 - [ ] The PR title follows `create: <description>` — a short prose title,
-      written full lowercase, eg. `create: payment flow threat model`.
+      written in lowercase, eg. `create: payment flow threat model`.
 
-Merge this PR when:
+#### Merge the PR
 
 - [ ] Review feedback is resolved.
 - [ ] The PR is squash-merged, using the PR title as the merge-commit message.
 
-After merging, complete these tasks:
+#### After merging
 
 - Delete the `latest/report/*` branch.
 
@@ -64,7 +65,7 @@ After merging, complete these tasks:
       tracker, and the register links out to it.
 - [ ] The PR title follows `update: <description>`.
 
-Merge this PR when:
+#### Merge the PR
 
 - [ ] The change it reflects is real — eg. the mitigation has actually shipped
       to production.

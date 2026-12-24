@@ -10,14 +10,13 @@
   - **Other stakeholders:** _____
 - **Workshop date:** YYYY-MM-DD
 - **PR:** #...
-- **Scope:** owner/repo@<commit>, or the subsystems / services / data flows assessed
+- **Scope:** `owner/repo@<commit>` or the services and data flows assessed
 - **Frameworks:** STRIDE, LINDDUN, OWASP Top 10, …
 
 ## Summary
 
-A short, single-paragraph verdict on the security and privacy posture of the
-scoped system, and the headline risks this workshop surfaced. What is the shape
-of the exposure?
+Summarize the most important security and privacy risks in one paragraph.
+Which assets are exposed, and who could be affected?
 
 ## Business context
 
@@ -31,8 +30,8 @@ reputational, regulatory, operational?
 
 ## Technical scope
 
-What is being threat modeled – the system boundaries and in-scope components?
-What is out-of-scope?
+Where are the system boundaries? Which components did the workshop cover?
+What did it exclude?
 
 What is the technology stack? What are the deployment environments and the
 integration points with other (out-of-scope) systems?
@@ -62,17 +61,18 @@ diagrams, and other models used in the workshop.
 
 ### Entry points
 
-The external interfaces, APIs, and user interfaces to the system.
+Which interfaces allow people or other systems to interact with the system?
 
 ### Trust boundaries
 
-Where trust changes, eg. internet to DMZ, DMZ to internal network.
+Where does data cross a trust boundary, such as the boundary between the
+public internet and an internal network?
 
 ## Threat assessment
 
-The core of the workshop. Assess each component, data flow, and asset against
-the chosen framework(s). Rate each threat by likelihood and impact to yield a
-severity, using a consistent scoring scheme.
+Assess each component, data flow, and asset using the selected frameworks.
+Choose one of the two table formats below and remove the unused example.
+Apply the same likelihood and impact scales throughout.
 
 | Ref | Component / Flow | Description | Type      | Countermeasures | Likelihood | Impact   | Severity |
 | --- | ---------------- | ----------- | --------- | --------------- | ---------- | -------- | -------- |
@@ -84,10 +84,10 @@ Alternatively, assess each critical component against the full list of threat
 types (the STRIDE categories, or the OWASP Top 10), one table per component,
 to check whether each attack vector can compromise a sensitive asset.
 
-## Component/Flow: _____
+### Component or data flow under review
 
-| Threat type | Threat description | Asset at risk | Countermeasures | Likelihood | Impact | Rating |
-| ----------- | ------------------ | ------------- | --------------- | ---------- | ------ | ------ |
+| Threat type | Threat description | Asset at risk | Countermeasures | Likelihood | Impact | Severity |
+| ----------- | ------------------ | ------------- | --------------- | ---------- | ------ | -------- |
 | Spoofing    | ...                | ...           | ...             | ...        | ...    | ...    |
 | Tampering   | ...                | ...           | ...             | ...        | ...    | ...    |
 | Repudiation | ...                | ...           | ...             | ...        | ...    | ...    |
@@ -97,22 +97,21 @@ to check whether each attack vector can compromise a sensitive asset.
 
 ## Risks raised
 
-Which of the threats above are worth tracking over time, and were therefore
-promoted into the [risk register](./REGISTER.md)? List their register references
-here. The register owns their ongoing status.
+List each tracked risk by its register reference and short name. Reuse the
+reference for an existing risk. Link to the register from the report using
+`[risk register](../REGISTER.md)`. Keep current status in the register.
 
 - TA1: Short name
 - TA2: Short name
 
 ## Mitigation strategies
 
-For each risk raised, the agreed mitigation strategy – or the reasoned decision
-to accept the risk with no mitigation. Record enough rationale that a future
-reader understands _why_ this response was chosen. Detailed step-by-step
-remediation belongs in the code repository's own issue tracker; link out to it.
+Explain the agreed response to each risk and why the team chose it. If
+the team accepts a risk, record the reasons. Link to the issue tracking
+any mitigation work in the relevant code repository.
 
 ## Follow-ups
 
 - [ ] Create tickets for mitigation work in the relevant code repositories.
-- [ ] Add / update the corresponding rows in the [`register](./REGISTER.md).
+- [ ] Add new risks to the register and update existing entries.
 - [ ] Schedule the next threat modeling workshop.

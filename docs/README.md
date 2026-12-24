@@ -9,7 +9,7 @@ the risk register.
   [architecture audits](https://github.com/kieranpotts/audits) repository.
 
 - [**Best practices**](./best-practices.md) \
-  Practical tips for running a good session and keeping the register honest.
+  Practical tips for running a good session and keeping the register current.
 
 - [**Risk rating**](./risk-rating.md) \
   How to rate a threat by likelihood and impact to yield a consistent severity.
