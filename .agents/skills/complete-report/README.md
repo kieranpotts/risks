@@ -30,19 +30,16 @@ Run from a `latest/report/*` branch:
 ## Recommended models
 
 A mid-tier model is sufficient. The merge itself is mechanical, but judging
-whether the review feedback has been settled needs a little more.
+whether the review feedback has been settled needs a little thought.
 
 ## Related skills
 
-- [**draft-report**](../draft-report/) \
-  Runs first, scaffolding the report and opening the pull request this skill
-  eventually merges.
+- [**draft-report**](../draft-report/) — Runs first, scaffolding the report and
+  opening the pull request this skill eventually merges.
 
-- [**review-report**](../review-report/) \
-  Runs immediately before, taking the pull request out of draft. This skill
-  refuses to merge until that has happened.
+- [**review-report**](../review-report/) — Runs immediately before, taking the
+  pull request out of draft. This skill refuses to merge until that has happened.
 
-- [**update-register**](../update-register/) \
-  Takes over once the report has landed. From then on, every change to the
-  register rows this workshop raised goes through that skill, because merged
-  reports are never edited.
+- [**update-register**](../update-register/) — Takes over once the report has
+  landed. From then on, every change to the register rows this workshop raised
+  goes through that skill, because merged reports are never edited.

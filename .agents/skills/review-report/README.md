@@ -41,13 +41,12 @@ mechanical, and the report itself is left untouched.
 
 ## Related skills
 
-- [**draft-report**](../draft-report/) \
-  Runs first, scaffolding the report and opening the draft pull request that
-  this skill later marks ready.
+- [**draft-report**](../draft-report/) — Runs first, scaffolding the report and
+  opening the draft pull request that this skill later marks ready.
 
-- [**complete-report**](../complete-report/) \
-  Runs next, once review has settled, squash-merging the report into `latest/main`.
+- [**complete-report**](../complete-report/) — Runs next, once review has
+  settled, squash-merging the report into `latest/main`.
 
-- [**update-register**](../update-register/) \
-  Maintains the risk register between workshops. This skill checks the
-  register rows a workshop raised, but never edits them.
+- [**update-register**](../update-register/) — Maintains the risk register
+  between workshops. This skill checks the register rows a workshop raised,
+  but never edits them.

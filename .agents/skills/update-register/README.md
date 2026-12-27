@@ -38,14 +38,14 @@ status-tracking rather than a new threat, needs a little more.
 
 ## Related skills
 
-- [**draft-report**](../draft-report/) \
-  Use that instead when the change is fresh threat identification. New threats
-  are raised by a workshop, and its report seeds the register rows.
+- [**draft-report**](../draft-report/) — Use that instead when the change is
+  fresh threat identification. New threats are raised by a workshop, and its
+  report seeds the register rows.
 
-- [**review-report**](../review-report/) \
-  Checks that the register rows a workshop claims to have raised really exist
-  before the report goes out for review.
+- [**review-report**](../review-report/) — Checks that the register rows a
+  workshop claims to have raised really exist before the report goes out for
+  review.
 
-- [**complete-report**](../complete-report/) \
-  Lands a workshop's initial register rows in `latest/main`. Every later
-  revision of those rows belongs to this skill.
+- [**complete-report**](../complete-report/) — Lands a workshop's initial
+  register rows in `latest/main`. Every later revision of those rows belongs
+  to this skill.

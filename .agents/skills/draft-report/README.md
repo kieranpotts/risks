@@ -34,17 +34,17 @@ pull request; the judgment-heavy work of the workshop itself comes later.
 
 ## Related skills
 
-- [**review-report**](../review-report/) \
-  Runs next, once the workshop findings have been written into the scaffolded
-  report, taking its pull request out of draft.
+- [**review-report**](../review-report/) — Runs next, once the workshop findings
+  have been written into the scaffolded report, taking its pull request out of
+  draft.
 
-- [**complete-report**](../complete-report/) \
-  Runs last, squash-merging the reviewed report into `latest/main`.
+- [**complete-report**](../complete-report/) — Runs last, squash-merging the
+  reviewed report into `latest/main`.
 
-- [**update-register**](../update-register/) \
-  Maintains the risk register between workshops. The register rows a workshop
-  raises are added on the report's own branch; every later change to those
-  rows goes through that skill instead.
+- [**update-register**](../update-register/) — Maintains the risk register
+  between workshops. The register rows a workshop raises are added on the
+  report's own branch; every later change to those rows goes through that
+  skill instead.
 
 ## References
 
