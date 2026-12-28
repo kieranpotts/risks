@@ -30,11 +30,11 @@ register and the lifecycle of threat modeling workshop reports via AI agents.
 
 ```mermaid
 flowchart LR
-  draft["🤖🧑<br/><b>draft-report</b>"]:::anthropic
+  draft["🤖<br/><b>draft-report</b>"]:::agentic
   workshop["🧑<br/>run the workshop,<br/>write findings and<br/>register rows"]:::anthropic
-  review["🤖🧑<br/><b>review-report</b>"]:::anthropic
-  complete["🤖🧑<br/><b>complete-report</b>"]:::anthropic
-  update["🤖🧑<br/><b>update-register</b>"]:::anthropic
+  review["🤖<br/><b>review-report</b>"]:::agentic
+  complete["🤖🧑<br/><b>complete-report</b>"]:::interactive
+  update["🤖🧑<br/><b>update-register</b>"]:::interactive
 
   draft ==> workshop
   workshop ==> review
@@ -42,14 +42,15 @@ flowchart LR
   complete -.-> update
 
   classDef agentic fill:#cce5ff,stroke:#004085,color:#004085,stroke-width:2px
-  classDef scripted fill:#e2e3e5,stroke:#4b5157,color:#383d41,stroke-width:2px
-  classDef anthropic fill:#fff3cd,stroke:#856404,color:#856404,stroke-width:2px,stroke-dasharray:2 3
+  classDef scripted fill:#e2e3e5,stroke:#4b5157,color:#383d41,stroke-width:1px
+  classDef interactive fill:#cce5ff,stroke:#004085,color:#004085,stroke-width:2px,stroke-dasharray:6 3
+  classDef anthropic fill:#d4edda,stroke:#155724,color:#155724,stroke-width:2px,stroke-dasharray:6 3
 ```
 
-The skills in this project are focused on the mechanics of managing the lifecycle of
-threat modeling workshop reports and the risk register.
-For help with the threat modeling process itself — running a workshop and
-identifying new and changed threats — you may instruct agents to use the
+The skills in this project are focused on the mechanics of managing the
+lifecycle of threat modeling workshop reports and the risk register. For help
+with the threat modeling process itself — running a workshop and identifying new
+and changed threats — you may instruct agents to use the
 [**probe**](https://github.com/kieranpotts/skills/tree/latest/dev/skills/probe)
 skill in my global skills collection.
 

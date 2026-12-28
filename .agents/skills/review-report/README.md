@@ -13,8 +13,8 @@ follow-ups are left for reviewers to comment on.
 
 Interactive. Where the target cannot be inferred from the checked-out
 `latest/report/<slug>` branch, the agent lists the open draft pull requests and
-asks which to mark ready. It also stops and reports back, rather than proceeding,
-when the report is missing substance.
+asks which to mark ready. It also stops and reports back, rather than
+proceeding, when the report is missing substance.
 
 ## How to invoke
 
@@ -33,6 +33,12 @@ Run from a `latest/report/*` branch:
 Or name the target pull request:
 
 > Review #42
+
+## Outcomes
+
+If the report has enough substance, its pull request is out of draft. If it
+doesn't, the agent lists the gaps and leaves the pull request in draft. No files
+change either way.
 
 ## Recommended models
 

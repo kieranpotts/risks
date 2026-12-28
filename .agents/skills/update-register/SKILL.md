@@ -21,23 +21,22 @@ system's security posture at all times.
 
 ## Parameters
 
-Determine the following information from the surrounding context and
-environment, if possible. If you're uncertain about the required parameters,
-prompt the user for clarification.
+Infer the inputs from the conversation, working directory, and environment.
+Ask the user if a required input is missing or ambiguous.
 
-- **Description of the change — REQUIRED.** Which tracked risk changed, and
+- **Description of the change (REQUIRED)** — Which tracked risk changed, and
   how. This is normally one of: a mitigation that has shipped or progressed; a
   scheduled review falling due; a risk that no longer applies and should be
-  retired; or a finding from an external audit or review that is worth
-  tracking over time as a new row.
+  retired; or a finding from an external audit or review that is worth tracking
+  over time as a new row.
 
-- **Slug — OPTIONAL.** A short, hyphen-delimited name for the change, used for
-  the branch and derived from the description if the user does not give one,
-  eg. `mfa-rollout` or `q3-review`.
+- **Slug (OPTIONAL)** — A short, hyphen-delimited name for the change, used for
+  the branch and derived from the description if the user does not give one, eg.
+  `mfa-rollout` or `q3-review`.
 
-- **Reality check — REQUIRED before merging.** Whether the change the update
-  describes is actually true yet, eg. whether the mitigation has really
-  reached production. Ask the user if this cannot be established from context.
+- **Reality check (REQUIRED)** — Whether the change the update describes is
+  actually true yet, eg. whether the mitigation has really reached production.
+  Ask the user if this cannot be established from context.
 
 ## Success criteria
 
@@ -59,7 +58,7 @@ prompt the user for clarification.
 - Every merged workshop report MUST be untouched, along with
   [`risks/INDEX.md`](../../../risks/INDEX.md).
 
-## Instructions
+## Step-by-step instructions
 
 1.  Establish what changed, and confirm it against the register.
 
@@ -146,15 +145,12 @@ prompt the user for clarification.
 
 ## Edge cases
 
-- The register row cites a mitigation issue in another repository, and its
-  state is unclear.
+- If the register row cites a mitigation issue in another repository, and its
+  state is unclear, then do not guess. Report what the row claims, say that you
+  could not confirm the mitigation shipped, and leave the row's status unchanged
+  until the user confirms.
 
-  Do not guess. Report what the row claims, say that you could not confirm the
-  mitigation shipped, and leave the row's status unchanged until the user
-  confirms.
-
-- Several unrelated risks changed at once, eg. at a scheduled review.
-
-  A single `latest/register/<slug>` branch MAY carry them, provided every row in
+- If several unrelated risks changed at once, eg. at a scheduled review, then
+  carry them on a single `latest/register/<slug>` branch, provided every row in
   it is true at merge time. Split the change where one row's update depends on
   work that has not yet shipped, so the rest is not held up.

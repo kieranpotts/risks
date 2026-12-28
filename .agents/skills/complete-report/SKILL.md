@@ -1,11 +1,11 @@
 ---
 name: complete-report
 description: >-
-  Land in `latest/main` the report from a threat modeling workshop. Use this skill
-  when the user says something like "complete report", "land this report",
+  Land in `latest/main` the report from a threat modeling workshop. Use this
+  skill when the user says something like "complete report", "land this report",
   "merge the report", or "the threat modeling workshop report is done". Do not
-  use this skill to update the risk register without also landing a new
-  workshop report.
+  use this skill to update the risk register without also landing a new workshop
+  report.
 compatibility: >-
   requires Read, Bash (git, gh)
 license: CC0-1.0
@@ -20,16 +20,15 @@ earlier, on this same branch.
 
 ## Parameters
 
-Determine the following information from the surrounding context and
-environment, if possible. If you're uncertain about the required parameters,
-prompt the user for clarification.
+Infer the inputs from the conversation, working directory, and environment.
+Ask the user if a required input is missing or ambiguous.
 
-- **Target — REQUIRED.** The workshop whose pull request is to be merged.
-  Infer it from the checked-out branch, which is named `latest/report/<slug>`.
-  If `latest/main` is checked out, resolve the target from the user's
-  description or from the open report pull requests.
+- **Target (REQUIRED)** — The workshop whose pull request is to be merged. Infer
+  it from the checked-out branch, which is named `latest/report/<slug>`. If
+  `latest/main` is checked out, resolve the target from the user's description
+  or from the open report pull requests.
 
-- **Merge approval — REQUIRED.** The user's explicit instruction to merge.
+- **Merge approval (REQUIRED)** — The user's explicit instruction to merge.
   Merging is irreversible in practice — the branch is deleted and the workshop
   report becomes immutable — so it MUST NOT be inferred from context alone.
 
@@ -51,7 +50,7 @@ prompt the user for clarification.
 - The merge MUST NOT have been accompanied by any edit to the report, the
   workshop index, or the risk register.
 
-## Instructions
+## Step-by-step instructions
 
 1.  Identify the workshop and its pull request.
 
@@ -132,8 +131,7 @@ prompt the user for clarification.
 
 ## Edge cases
 
-- The pull request has merge conflicts against `latest/main`.
-
-  Stop and report them. Conflicts usually mean another workshop landed a
-  register row or index row in the meantime, and resolving them is an edit to
-  the report's branch, which is outside this skill's remit.
+- If the pull request has merge conflicts against `latest/main`, then stop and
+  report them. Conflicts usually mean another workshop landed a register row or
+  index row in the meantime, and resolving them is an edit to the report's
+  branch, which is outside this skill's remit.

@@ -21,26 +21,24 @@ rows to the risk register.
 
 ## Parameters
 
-Determine the following information from the surrounding context and
-environment, if possible. If you're uncertain about the required parameters,
-prompt the user for clarification.
+Infer the inputs from the conversation, working directory, and environment.
+Ask the user if a required input is missing or ambiguous.
 
-- **Scope — REQUIRED.** The system, subsystems, services, or data flows being
-  threat modeled, with the `owner/repo@commit` or the version where
-  applicable.
+- **Scope (REQUIRED)** — The system, subsystems, services, or data flows being
+  threat modeled, with the `owner/repo@commit` or the version where applicable.
 
-- **Frameworks — OPTIONAL.** The threat modeling lenses the workshop will
-  apply. Defaults to STRIDE, which is the minimum. Add LINDDUN where the
-  system handles personal data, and the OWASP Top 10 or a similar checklist
-  for web-facing systems.
+- **Frameworks (OPTIONAL)** — The threat modeling lenses the workshop will
+  apply. Defaults to STRIDE, which is the minimum. Add LINDDUN where the system
+  handles personal data, and the OWASP Top 10 or a similar checklist for
+  web-facing systems.
 
-- **Workshop date — OPTIONAL.** The date the workshop was, or will be, held.
+- **Workshop date (OPTIONAL)** — The date the workshop was, or will be, held.
   Assume today, resolved with the Unix `date` command.
 
-- **Facilitator — OPTIONAL.** Who is running the workshop. Assume the current
+- **Facilitator (OPTIONAL)** — Who is running the workshop. Assume the current
   user, discovered from the Git configuration.
 
-- **Prior workshop report — OPTIONAL.** An earlier report covering the same
+- **Prior workshop report (OPTIONAL)** — An earlier report covering the same
   system, where this workshop revisits one. Discover it from
   [`risks/INDEX.md`](../../../risks/INDEX.md).
 
@@ -64,7 +62,7 @@ prompt the user for clarification.
 
 - [`risks/REGISTER.md`](../../../risks/REGISTER.md) MUST be unchanged.
 
-## Instructions
+## Step-by-step instructions
 
 1.  Establish a short description of the workshop, in the present tense, full
     lowercase, and NOT terminated by a period. Keep this in memory: it becomes
@@ -162,9 +160,3 @@ prompt the user for clarification.
   Register rows record threats that an assessment actually raised. Seeding
   them beforehand would put unfounded entries in the living register, which is
   the single source of truth for current risk status.
-
-## References
-
-- [TS-54: Threat Modeling](https://kieranpotts.com/standards/054) — Read when
-  the report template's structure or the rating scheme is unclear. This is the
-  standard the template follows.

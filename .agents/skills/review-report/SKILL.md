@@ -21,15 +21,13 @@ then hand the report to its reviewers untouched.
 
 ## Parameters
 
-Determine the following information from the surrounding context and
-environment, if possible. If you're uncertain about the required parameters,
-prompt the user for clarification.
+Infer the inputs from the conversation, working directory, and environment.
+Ask the user if a required input is missing or ambiguous.
 
-- **Target — REQUIRED.** The workshop whose pull request is to be marked
-  ready. Infer it from the checked-out branch, which is named
-  `latest/report/<slug>`. If `latest/main` is checked out, or the user names a
-  pull request number instead, resolve the target from the open draft pull
-  requests.
+- **Target (REQUIRED)** — The workshop whose pull request is to be marked ready.
+  Infer it from the checked-out branch, which is named `latest/report/<slug>`.
+  If `latest/main` is checked out, or the user names a pull request number
+  instead, resolve the target from the open draft pull requests.
 
 ## Success criteria
 
@@ -50,7 +48,7 @@ prompt the user for clarification.
 - The repository's files MUST be unchanged. This skill alters the pull
   request's state, never its contents.
 
-## Instructions
+## Step-by-step instructions
 
 1.  Identify the workshop and its pull request.
 
@@ -105,17 +103,15 @@ prompt the user for clarification.
 
 - You MUST NOT merge the pull request.
 
-  Landing the report in `latest/main` is a separate, later stage of the workflow,
-  and it happens only once review has settled.
+  Landing the report in `latest/main` is a separate, later stage of the
+  workflow, and it happens only once review has settled.
 
 ## Edge cases
 
-- The pull request is already out of draft.
+- If the pull request is already out of draft, then report that it is already
+  ready for review, run the completeness check anyway, and surface any gaps you
+  find. Do not re-open it as a draft.
 
-  Report that it is already ready for review, run the completeness check
-  anyway, and surface any gaps you find. Do not re-open it as a draft.
-
-- The branch holds more than one workshop report.
-
-  Stop and tell the user. The workflow expects exactly one workshop per branch
-  and pull request, and a reviewer cannot weigh in on two scopes at once.
+- If the branch holds more than one workshop report, then stop and tell the
+  user. The workflow expects exactly one workshop per branch and pull request,
+  and a reviewer cannot weigh in on two scopes at once.

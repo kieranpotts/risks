@@ -27,6 +27,13 @@ settled.
 
 > Threat model the payment flow.
 
+## Outcomes
+
+You get a `latest/report/<slug>` branch holding a blank report, with its
+metadata filled in and a row in the workshop index. A draft pull request is
+open. The findings are left for the workshop to write, and the risk register is
+unchanged.
+
 ## Recommended models
 
 A fast, cheap model is sufficient. The skill only scaffolds the report and its
