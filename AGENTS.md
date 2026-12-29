@@ -48,8 +48,8 @@ There are no lifecycle states. The register is updated in place.
 
 3.  Update `risks/REGISTER.md`. Assign new references only to new risks.
 
-4.  Commit as `create: <description>`, description all lowercase. Open a draft PR
-    with the same title.
+4.  Commit as `create: <description>`, description all lowercase. Open a draft
+    PR with the same title.
 
 5.  Mark it ready for review. Once settled, squash-merge using the PR title, and
     delete the branch.
@@ -58,11 +58,17 @@ There are no lifecycle states. The register is updated in place.
 
 1.  Branch off `latest/main` as `latest/register/<slug>`.
 
-2.  Update affected rows: mitigation status, severity, residual risk, review date.
+2.  Update affected rows: mitigation status, severity, residual risk, review
+    date.
 
 3.  Commit as `update: <description>` and open a PR.
 
 4.  Merge once the change is real, eg. the mitigation has shipped.
+
+## Tools
+
+- **`make format`** — Format the Markdown files, in place. To format only some
+  files, run `./run/format <file>...` directly.
 
 ## Rules
 
@@ -91,9 +97,9 @@ There are no lifecycle states. The register is updated in place.
 ## Skills
 
 The `.agents/skills/` directory provides on-demand skills for running workshops
-and managing the risk register. See the `README` in that directory for descriptions
-of the available skills and their triggers. It is RECOMMENDED to use these skills
-to drive the workflow.
+and managing the risk register. See the `README` in that directory for
+descriptions of the available skills and their triggers. It is RECOMMENDED to
+use these skills to drive the workflow.
 
 `.claude/skills` is a symlink to `.agents/skills` for auto-discovery by
 Claude Code.
