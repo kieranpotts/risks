@@ -124,11 +124,11 @@ Ask the user if a required input is missing or ambiguous.
     git push
     ```
 
-10. Summarize what you did, and direct the user to the next stage: run the
-    threat modeling workshop itself — decompose the system, assess it against
-    the chosen frameworks, rate each threat, and promote the risks worth
-    tracking into the risk register — writing into the report you just
-    scaffolded rather than starting a new one.
+10.  Summarize what you did, and direct the user to the next stage: run the
+     threat modeling workshop itself — decompose the system, assess it against
+     the chosen frameworks, rate each threat, and promote the risks worth
+     tracking into the risk register — writing into the report you just
+     scaffolded rather than starting a new one.
 
 ## Rules
 

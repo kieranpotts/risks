@@ -103,7 +103,8 @@ store is already restricted to the payments team.
 
 ## Follow-ups
 
-- [ ] Create ticket in acme/payments-service for Stripe webhook signature verification.
+- [ ] Create ticket in acme/payments-service for Stripe webhook signature
+      verification.
 - [ ] Create ticket in acme/payments-service for webhook payload redaction.
 - [ ] Add TA1 and TA2 to the [register](../REGISTER.md).
 - [ ] Schedule the next threat modeling workshop.

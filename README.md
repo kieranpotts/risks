@@ -29,8 +29,8 @@ For reviews of the structure and maintainability of the code and data, see
 - [**Reports**](./risks/) — The permanent archive of reports from threat
   modeling workshops, one directory per workshop.
 
-  - The [`INDEX`](./risks/INDEX.md) lists every report merged into `latest/main`,
-    newest first.
+  - The [`INDEX`](./risks/INDEX.md) lists every report merged into
+    `latest/main`, newest first.
 
   - Use the [`TEMPLATE`](./risks/TEMPLATE.md) to start a new threat modeling
     workshop report.
@@ -48,8 +48,8 @@ For reviews of the structure and maintainability of the code and data, see
 
 Use these six repositories to answer different questions about the same system.
 
-- [**📋 Software Requirements Specification (SRS)**](https://github.com/kieranpotts/specs) —
-  What does the system do today? What changes have been proposed?
+- [**📋 Software Requirements Specification (SRS)**](https://github.com/kieranpotts/specs)
+  — What does the system do today? What changes have been proposed?
 
 - [**📐 Design Docs**](https://github.com/kieranpotts/design) —
   How is the production system structured, and how do its parts interact?
@@ -63,8 +63,8 @@ Use these six repositories to answer different questions about the same system.
 - [**🔍 Architecture Audits**](https://github.com/kieranpotts/audits) —
   What structural problems did reviewers find in the code and data?
 
-- [**⚠️ Risk Register**](https://github.com/kieranpotts/risks) (this repository) —
-  Which security and privacy risks remain, and how are they being managed?
+- [**⚠️ Risk Register**](https://github.com/kieranpotts/risks) (this repository)
+  — Which security and privacy risks remain, and how are they being managed?
 
 The [**✨ Agent Skills**](https://github.com/kieranpotts/skills) collection
 helps automate workflows across these repositories.

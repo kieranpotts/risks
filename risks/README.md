@@ -21,13 +21,13 @@ risks/
 
 ## Workflow
 
-1. [Scope the workshop](../CONTRIBUTING.md#report-a-workshop) and gather
-   the diagrams and reports needed for the assessment.
-2. Copy the [report template](./TEMPLATE.md) to `YYYY-MM-DD-<slug>/README.md`
-   on a `latest/report/<slug>` branch. Use the workshop date and a short,
-   hyphenated description of the scope.
-3. Record the findings and link to supporting files in the same directory.
-4. Add the report to the [index](./INDEX.md) and update the
-   [register](./REGISTER.md) with new and reassessed risks.
-5. Submit the changes in a draft pull request. Mark it ready for review,
-   resolve comments, and squash-merge into `latest/main`.
+1.  [Scope the workshop](../CONTRIBUTING.md#report-a-workshop) and gather
+    the diagrams and reports needed for the assessment.
+2.  Copy the [report template](./TEMPLATE.md) to `YYYY-MM-DD-<slug>/README.md`
+    on a `latest/report/<slug>` branch. Use the workshop date and a short,
+    hyphenated description of the scope.
+3.  Record the findings and link to supporting files in the same directory.
+4.  Add the report to the [index](./INDEX.md) and update the
+    [register](./REGISTER.md) with new and reassessed risks.
+5.  Submit the changes in a draft pull request. Mark it ready for review,
+    resolve comments, and squash-merge into `latest/main`.

@@ -9,8 +9,8 @@ See the [workshop index](./INDEX.md) for the original assessments and the
 
 ## Fields
 
-- **Ref:** Unique reference number, eg. `TA1`. Prefix by source where useful, eg.
-  `TA` = threat assessment, `AS` = AppSec/audit, etc.
+- **Ref:** Unique reference number, eg. `TA1`. Prefix by source where useful,
+  eg. `TA` = threat assessment, `AS` = AppSec/audit, etc.
 
 - **Risk:** Short, descriptive, unique name. Name the affected asset or service.
 

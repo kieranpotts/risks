@@ -54,7 +54,6 @@ and changed threats — you may instruct agents to use the
 [**probe**](https://github.com/kieranpotts/skills/tree/latest/dev/skills/probe)
 skill in my global skills collection.
 
-
 ## Compatibility
 
 These skills are compatible with the [Agent Skills](https://agentskills.io/)

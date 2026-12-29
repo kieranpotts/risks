@@ -20,8 +20,8 @@ champion facilitates; everyone else plays security analyst.
 
 ## Use more than one model
 
-Review several representations of the system – infrastructure, data
-flows (at rest and in transit), services and components, component boundaries and
+Review several representations of the system – infrastructure, data flows (at
+rest and in transit), services and components, component boundaries and
 interfaces, business logic, and external dependencies. Each model surfaces a
 different category of threat.
 
@@ -68,6 +68,6 @@ the register keeps a full account of everything that was ever tracked.
 ## Keep workshop reports immutable
 
 Do not edit a merged workshop report as the system changes underneath it. To
-reassess, hold a new session. The [`INDEX`](../risks/INDEX.md) is a trail of when
-the system was examined and what was found each time, not a single living
+reassess, hold a new session. The [`INDEX`](../risks/INDEX.md) is a trail of
+when the system was examined and what was found each time, not a single living
 verdict – that is the register's job.
