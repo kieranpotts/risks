@@ -46,7 +46,11 @@ For reviews of the structure and maintainability of the code and data, see
 
 ## Ecosystem
 
-Use these six repositories to answer different questions about the same system.
+Use these seven repositories to answer different questions about the same
+system.
+
+- [**💡 Product Ideas**](https://github.com/kieranpotts/ideas) — What should we
+  build next, and why?
 
 - [**📋 Software Requirements Specification (SRS)**](https://github.com/kieranpotts/specs)
   — What does the system do today? What changes have been proposed?
